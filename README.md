@@ -1,1 +1,0 @@
-# CCC-Safety-Spot
